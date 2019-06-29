@@ -1,4 +1,4 @@
-# Notes for STM32F103RC16 small development board
+# Notes
 
 Purchased the board on ebay [here](https://www.ebay.com/itm/Mini-STM32F103RCT6-ARM-STM32-Small-System-Development-Board-Module-For-Arduino/332964899928?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649) for $13.88.
 
