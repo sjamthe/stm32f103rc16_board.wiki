@@ -8,4 +8,4 @@ Better price ($6.99) and documentation on AliExpress [here](https://www.aliexpre
 ![Board Pinout](https://github.com/sjamthe/stm32f103rc16_board/blob/master/doc/stm32pinout.jpg?raw=true)
 
 ## SWD Pinout
-
+![SWD Pinout](https://github.com/sjamthe/stm32f103rc16_board/blob/master/doc/ARM_Interface_SWD_250.jpg?raw=true)
